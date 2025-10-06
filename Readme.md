@@ -2,7 +2,7 @@
 
 A simple Node + Express currency converter app with a static frontend in `public/`.
 
-Live demo: Replace this with your deployed URL -> https://example.com
+Live demo: Replace this with your deployed URL -> https://currency-converter-two-pink-32.vercel.app
 
 ## What it is
 
